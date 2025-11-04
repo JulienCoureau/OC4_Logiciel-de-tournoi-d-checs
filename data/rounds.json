@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "tournament_id": 1,
+    "round_number": 1,
+    "nom": "Round 1",
+    "date_debut": "2025-10-24 10:45",
+    "date_fin": null,
+    "match_ids": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2,
+    "tournament_id": 1,
+    "round_number": 2,
+    "nom": "Round 2",
+    "date_debut": "2025-10-24 10:46",
+    "date_fin": null,
+    "match_ids": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": 3,
+    "tournament_id": 1,
+    "round_number": 3,
+    "nom": "Round 3",
+    "date_debut": "2025-10-24 10:47",
+    "date_fin": null,
+    "match_ids": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": 4,
+    "tournament_id": 1,
+    "round_number": 4,
+    "nom": "Round 4",
+    "date_debut": "2025-10-24 10:53",
+    "date_fin": null,
+    "match_ids": [
+      7,
+      8
+    ]
+  },
+  {
+    "id": 5,
+    "tournament_id": 2,
+    "round_number": 1,
+    "nom": "Round 1",
+    "date_debut": "2025-10-24 11:24",
+    "date_fin": null,
+    "match_ids": [
+      9,
+      10
+    ]
+  },
+  {
+    "id": 6,
+    "tournament_id": 2,
+    "round_number": 2,
+    "nom": "Round 2",
+    "date_debut": "2025-10-26 08:42",
+    "date_fin": null,
+    "match_ids": [
+      11,
+      12
+    ]
+  },
+  {
+    "id": 7,
+    "tournament_id": 2,
+    "round_number": 3,
+    "nom": "Round 3",
+    "date_debut": "2025-10-27 22:16",
+    "date_fin": null,
+    "match_ids": [
+      13,
+      14
+    ]
+  },
+  {
+    "id": 8,
+    "tournament_id": 3,
+    "round_number": 1,
+    "nom": "Round 1",
+    "date_debut": "2025-10-30 15:27",
+    "date_fin": null,
+    "match_ids": [
+      15,
+      16
+    ]
+  },
+  {
+    "id": 9,
+    "tournament_id": 3,
+    "round_number": 2,
+    "nom": "Round 2",
+    "date_debut": "2025-10-30 15:28",
+    "date_fin": null,
+    "match_ids": [
+      17,
+      18
+    ]
+  },
+  {
+    "id": 10,
+    "tournament_id": 3,
+    "round_number": 3,
+    "nom": "Round 3",
+    "date_debut": "2025-11-01 10:53",
+    "date_fin": null,
+    "match_ids": [
+      19,
+      20
+    ]
+  },
+  {
+    "id": 11,
+    "tournament_id": 4,
+    "round_number": 1,
+    "nom": "Round 1",
+    "date_debut": "2025-11-03 08:56",
+    "date_fin": null,
+    "match_ids": [
+      21,
+      22
+    ]
+  },
+  {
+    "id": 12,
+    "tournament_id": 4,
+    "round_number": 2,
+    "nom": "Round 2",
+    "date_debut": "2025-11-03 08:57",
+    "date_fin": null,
+    "match_ids": [
+      23,
+      24
+    ]
+  },
+  {
+    "id": 13,
+    "tournament_id": 4,
+    "round_number": 3,
+    "nom": "Round 3",
+    "date_debut": "2025-11-03 08:57",
+    "date_fin": null,
+    "match_ids": [
+      25,
+      26
+    ]
+  },
+  {
+    "id": 14,
+    "tournament_id": 4,
+    "round_number": 4,
+    "nom": "Round 4",
+    "date_debut": "2025-11-03 08:58",
+    "date_fin": null,
+    "match_ids": []
+  }
+]

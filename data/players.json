@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nom": "Lucu",
+    "prenom": "Maxime",
+    "date_naissance": "1996-07-12",
+    "identifiant_national": "LM12345",
+    "classement": 0
+  },
+  {
+    "id": 2,
+    "nom": "Dupont",
+    "prenom": "Antoine",
+    "date_naissance": "1997-08-09",
+    "identifiant_national": "DA12345",
+    "classement": 0
+  },
+  {
+    "id": 3,
+    "nom": "Serin",
+    "prenom": "Baptiste",
+    "date_naissance": "1994-08-06",
+    "identifiant_national": "SB12345",
+    "classement": 0
+  },
+  {
+    "id": 4,
+    "nom": "Dupuy",
+    "prenom": "Colin",
+    "date_naissance": "2006-03-26",
+    "identifiant_national": "DC12345",
+    "classement": 0
+  },
+  {
+    "id": 5,
+    "nom": "Huteau",
+    "prenom": "Valentin",
+    "date_naissance": "2007-09-10",
+    "identifiant_national": "HV12345",
+    "classement": 0
+  },
+  {
+    "id": 6,
+    "nom": "Jalibert",
+    "prenom": "Mathieu",
+    "date_naissance": "1998-02-28",
+    "identifiant_national": "JM12345",
+    "classement": 0
+  },
+  {
+    "id": 7,
+    "nom": "Bernard",
+    "prenom": "Laporte",
+    "date_naissance": "1966-06-28",
+    "identifiant_national": "BL12345",
+    "classement": 0
+  },
+  {
+    "id": 8,
+    "nom": "Mateo",
+    "prenom": "Fr",
+    "date_naissance": "2006-12-19",
+    "identifiant_national": "MF12345",
+    "classement": 0
+  }
+]
